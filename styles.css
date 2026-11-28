@@ -1,0 +1,45 @@
+html {
+	background-color: #180022;
+}
+p {
+	color: #ccccff;
+	font-family: "Roboto Mono";
+    font-weight: 1100;
+}
+i {
+	color: #ccccff;
+	font-family: "Roboto Mono";
+    font-weight: 1100;
+}
+h1 {
+	color: #ccccff;
+	font-family: "Roboto Mono";
+    font-weight: 1600;
+}
+a {
+	color: #ffccff;
+	font-family: "Roboto Mono"
+	font-family: 800;
+}
+a:visted {
+	color: #ffccff;
+	font-family: "Roboto Mono"
+	font-family: 800;
+}
+a:hover {
+	color: #ffdcff;
+	font-family: "Roboto Mono"
+	font-family: 800;
+}
+.center {
+	text-align: center;
+    color: #ccccff;
+    font-family: "Roboto Mono";
+    font-weight: 1600;
+}
+.text {
+    color: #ccccff;
+    font-family: "Roboto Mono";
+    font-weight: 1100;
+	padding: 0px 20px 0px;
+}
